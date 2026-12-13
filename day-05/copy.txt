@@ -1,0 +1,1 @@
+Hello! I am learning Node.js. Streams help us process data in chunks. I want to become a backend developer.
